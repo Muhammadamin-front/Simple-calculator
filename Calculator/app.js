@@ -1,0 +1,23 @@
+ let outputScreen = document.getElementById("outputscreen")
+ function display(num){
+    outputScreen.value += num
+ }
+ function Calculate(){ 
+ try{
+    outputScreen.value = eval 
+    (outputScreen.value);
+ }
+
+ catch(err)
+ {
+    alert("Invalid")
+ }
+
+}
+function Clear(){
+    outputScreen.value = "";
+}
+function del(){
+    outputScreen.value = outputscreen.value
+    .slice(0,-1)
+}
